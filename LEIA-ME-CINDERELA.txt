@@ -1,0 +1,5 @@
+Álbum Online — Cinderela
+Paleta: azul serenity e dourado.
+ID do evento no Supabase: cinderela
+Substitua assets/moldura.png pela moldura personalizada.
+Publique os arquivos na raiz do GitHub Pages.
